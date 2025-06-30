@@ -1916,6 +1916,10 @@
 		(uuid "2690d2a3-81c9-4907-b929-d209e4c118fa")
 	)
 	(no_connect
+		(at 116.84 133.35)
+		(uuid "5cf85653-6afc-47f1-9208-733d7bd6bae0")
+	)
+	(no_connect
 		(at 168.91 128.27)
 		(uuid "a4010506-a6ea-4435-9349-80b543bb05e0")
 	)
@@ -1980,6 +1984,16 @@
 			(type default)
 		)
 		(uuid "0da920c3-5a6e-4997-99c5-ff17f34b0c45")
+	)
+	(wire
+		(pts
+			(xy 166.37 80.01) (xy 171.45 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15e36b67-9345-49cd-ba6a-1fd45e113a50")
 	)
 	(wire
 		(pts
@@ -2293,6 +2307,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 74.93) (xy 171.45 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b91e82cf-898d-4b20-b678-f454876f412d")
+	)
+	(wire
+		(pts
 			(xy 96.52 119.38) (xy 96.52 120.65)
 		)
 		(stroke
@@ -2340,6 +2364,16 @@
 			(type default)
 		)
 		(uuid "e9b41fe7-64ae-4350-8aad-051eb73c6d2f")
+	)
+	(wire
+		(pts
+			(xy 166.37 77.47) (xy 171.45 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef0b99d1-0a47-427f-8c38-b78501e7360c")
 	)
 	(wire
 		(pts
@@ -2401,6 +2435,16 @@
 		)
 		(uuid "ff14c390-e6b5-4875-a3ad-0ed242a48ae4")
 	)
+	(wire
+		(pts
+			(xy 166.37 82.55) (xy 171.45 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fffb26d7-dbc0-40d8-bc46-de78db90f6e0")
+	)
 	(hierarchical_label "SCL"
 		(shape input)
 		(at 162.56 133.35 180)
@@ -2411,6 +2455,17 @@
 			(justify right)
 		)
 		(uuid "08009fcb-c6d8-4ab2-94be-343a6959b731")
+	)
+	(hierarchical_label "MISO"
+		(shape output)
+		(at 166.37 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b5eb7ac-587a-4876-899b-2aa90cd51497")
 	)
 	(hierarchical_label "MOSI"
 		(shape input)
@@ -2445,6 +2500,17 @@
 		)
 		(uuid "735220f3-cf2d-4268-9529-515c32813399")
 	)
+	(hierarchical_label "MOSI"
+		(shape input)
+		(at 166.37 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73c8cca1-ccbe-45ca-a5d0-87d4f8a62d60")
+	)
 	(hierarchical_label "SDA"
 		(shape bidirectional)
 		(at 162.56 130.81 180)
@@ -2455,6 +2521,17 @@
 			(justify right)
 		)
 		(uuid "7b544065-e7ad-42de-9687-8f66f8035410")
+	)
+	(hierarchical_label "SCK"
+		(shape input)
+		(at 166.37 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "98ce0b3f-4588-428d-929a-af84caf5646b")
 	)
 	(hierarchical_label "~{ACCEL_CS}"
 		(shape input)
@@ -2499,6 +2576,48 @@
 			(justify right)
 		)
 		(uuid "ce947e38-66e7-43aa-9203-082b1795cf62")
+	)
+	(hierarchical_label "~{HIGHG_CS}"
+		(shape input)
+		(at 166.37 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e6fb8adf-c05c-42ea-85f5-8740ade5225a")
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 120.65 138.43 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e154247-e045-41bd-bac5-40da8b0a2e0c")
+		(property "Netclass" "50"
+			(at 121.3485 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -59.69 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")

@@ -689,10 +689,6 @@
 		(color 0 0 0 0)
 		(uuid "c3bf6a81-5875-4b71-9697-365f4e17c975")
 	)
-	(no_connect
-		(at 132.08 80.01)
-		(uuid "d6d5fdb4-8b21-4561-9f05-001b14ad6d12")
-	)
 	(wire
 		(pts
 			(xy 139.7 88.9) (xy 139.7 87.63)
@@ -702,6 +698,16 @@
 			(type default)
 		)
 		(uuid "03a9a59b-31a1-4d7d-8f84-b31466e2bdf0")
+	)
+	(wire
+		(pts
+			(xy 130.81 80.01) (xy 130.81 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "100443c0-6a85-4361-9b6e-c37d968c8153")
 	)
 	(wire
 		(pts
@@ -812,6 +818,16 @@
 			(type default)
 		)
 		(uuid "a0dfe7a9-5af7-44e1-8646-83fc2ef12276")
+	)
+	(wire
+		(pts
+			(xy 132.08 80.01) (xy 130.81 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72e18dd-cabc-4d39-9246-8a48122590c0")
 	)
 	(wire
 		(pts
@@ -1007,7 +1023,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
 			(at 156.21 69.85 0)
 			(effects
 				(font
@@ -1110,6 +1126,72 @@
 			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/c5ba66a7-1bf4-4a9b-9189-a71a387639cc"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 130.81 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87a5584e-da5e-4a0c-8f69-7a4721b75713")
+		(property "Reference" "#PWR068"
+			(at 130.81 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d716b18a-e21a-4081-b847-8e0b9d35de0b")
+		)
+		(instances
+			(project "practical-try2"
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/c5ba66a7-1bf4-4a9b-9189-a71a387639cc"
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
