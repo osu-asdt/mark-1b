@@ -2586,6 +2586,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 76.2) (xy 104.14 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f749222-0186-48d6-a6e9-c8da3751ddbe")
+	)
+	(wire
+		(pts
 			(xy 97.79 83.82) (xy 104.14 83.82)
 		)
 		(stroke
@@ -2977,6 +2987,17 @@
 			(justify left)
 		)
 		(uuid "573b8497-d4f2-42e0-9f3d-67a8f601b90f")
+	)
+	(hierarchical_label "~{RESET}"
+		(shape input)
+		(at 97.79 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75c2e742-f701-4148-ae72-67bce9313731")
 	)
 	(hierarchical_label "INT"
 		(shape output)
@@ -4864,7 +4885,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 218.44 87.63 0)
 			(effects
 				(font
