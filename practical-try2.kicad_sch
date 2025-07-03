@@ -2234,6 +2234,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:D_Small"
 			(pin_numbers
 				(hide yes)
@@ -4753,12 +4903,6 @@
 		(uuid "1195382b-547d-4596-a931-f1be113b927e")
 	)
 	(junction
-		(at 59.69 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27c0632f-cdeb-4caf-a869-83d16de11495")
-	)
-	(junction
 		(at 231.14 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4799,6 +4943,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71090ad8-610f-46f3-8373-66fcb396c2b3")
+	)
+	(junction
+		(at 57.15 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73d3e91d-da2a-4bfc-97f4-067914ebd3af")
 	)
 	(junction
 		(at 76.2 115.57)
@@ -5038,16 +5188,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 154.94) (xy 52.07 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bab8887-33ed-4000-8b0d-013180d8b2b5")
-	)
-	(wire
-		(pts
 			(xy 152.4 172.72) (xy 156.21 172.72)
 		)
 		(stroke
@@ -5065,6 +5205,16 @@
 			(type default)
 		)
 		(uuid "11de74d6-ac97-4439-8037-da85bf811b6a")
+	)
+	(wire
+		(pts
+			(xy 57.15 170.18) (xy 57.15 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "135bb24c-7b15-4c6a-a323-80c943f618ce")
 	)
 	(wire
 		(pts
@@ -5095,6 +5245,16 @@
 			(type default)
 		)
 		(uuid "177c7291-25e1-4377-9e06-82dd6e21bbdb")
+	)
+	(wire
+		(pts
+			(xy 49.53 171.45) (xy 57.15 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "178ff91a-9e18-4500-bf9a-3cb37e43d579")
 	)
 	(wire
 		(pts
@@ -5388,16 +5548,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 153.67) (xy 59.69 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3425f937-e38c-4cca-afb5-8f350a94ca10")
-	)
-	(wire
-		(pts
 			(xy 43.18 41.91) (xy 44.45 41.91)
 		)
 		(stroke
@@ -5528,7 +5678,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 154.94) (xy 77.47 154.94)
+			(xy 76.2 171.45) (xy 78.74 171.45)
 		)
 		(stroke
 			(width 0)
@@ -5728,16 +5878,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 154.94) (xy 62.23 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c12125b-68c1-44f4-aa92-b45b1b6d5d50")
-	)
-	(wire
-		(pts
 			(xy 38.1 142.24) (xy 38.1 143.51)
 		)
 		(stroke
@@ -5918,13 +6058,23 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 154.94) (xy 77.47 153.67)
+			(xy 78.74 171.45) (xy 78.74 170.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "91dfdee3-acfa-411d-b6c5-01b2cd18158a")
+	)
+	(wire
+		(pts
+			(xy 49.53 161.29) (xy 49.53 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92c259eb-a3c4-45aa-92ef-6f52ca52dd49")
 	)
 	(wire
 		(pts
@@ -5938,6 +6088,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 171.45) (xy 49.53 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "938e9842-d195-4878-9ee4-c1ac0edbb291")
+	)
+	(wire
+		(pts
 			(xy 200.66 127) (xy 208.28 127)
 		)
 		(stroke
@@ -5945,16 +6105,6 @@
 			(type default)
 		)
 		(uuid "93c8f483-ae80-483d-8982-ea7d556d03df")
-	)
-	(wire
-		(pts
-			(xy 52.07 154.94) (xy 52.07 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "959b1224-b16c-41b0-a7c8-285131879c23")
 	)
 	(wire
 		(pts
@@ -6438,6 +6588,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 171.45) (xy 63.5 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e476f7f9-73a3-4ad6-95c5-b32ee5c49006")
+	)
+	(wire
+		(pts
 			(xy 130.81 39.37) (xy 121.92 39.37)
 		)
 		(stroke
@@ -6625,6 +6785,16 @@
 			(type default)
 		)
 		(uuid "f46df20b-fdb3-4a34-bd88-7fc69b1d37cf")
+	)
+	(wire
+		(pts
+			(xy 57.15 161.29) (xy 57.15 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f53968d3-5a63-4f6b-9fa9-cb6c2238a413")
 	)
 	(wire
 		(pts
@@ -7497,6 +7667,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 46.99 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C52923"
+			(at 46.99 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1a97458-e409-4434-adda-b98b8401dc16")
 		)
@@ -7565,6 +7751,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 100.33 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1525"
+			(at 100.33 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -7637,6 +7839,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 46.99 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C25744"
+			(at 46.99 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "732f45f8-422d-40ff-9a6b-8f593743fd0b")
 		)
@@ -7705,6 +7923,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 185.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1525"
+			(at 185.42 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8039,6 +8273,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 26.67 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84db92d8-77bc-4937-b1ce-2dfa2f99985b")
 		)
@@ -8172,6 +8414,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 91.44 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C17168"
+			(at 91.44 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "16f206c3-7255-4180-bd79-8aaec15e83e6")
 		)
@@ -8242,6 +8500,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 168.91 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C52923"
+			(at 168.91 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4b5cd53b-78c2-488e-a04d-c8c10b20036a")
 		)
@@ -8252,6 +8526,85 @@
 			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 57.15 166.37 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "22824e4f-a50c-4e93-b99c-205da7adc4fa")
+		(property "Reference" "D4"
+			(at 59.69 165.4174 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 59.69 167.9574 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 57.15 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 57.15 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 57.15 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "lcsc" "C8598"
+			(at 57.15 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "56e0ff59-6d39-4680-873c-f166b00c2320")
+		)
+		(pin "1"
+			(uuid "f331e19b-3c20-42a0-a0b6-d1c25cccfeea")
+		)
+		(instances
+			(project "practical-try2"
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -8310,6 +8663,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 90.17 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1525"
+			(at 90.17 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8448,6 +8817,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "2151-RDTE-4.000-3030-NS1CT-ND"
+			(at 234.95 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6d22141d-92c3-4e72-a7d3-f4d8cfa98ffd")
 		)
@@ -8516,6 +8893,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 123.19 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -8588,6 +8973,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 38.1 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f41b2d26-27a8-412e-beac-c9ef5d95c89d")
 		)
@@ -8656,6 +9049,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 82.55 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C52923"
+			(at 82.55 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -8809,6 +9218,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 231.14 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C64898"
+			(at 231.14 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -9145,6 +9570,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 111.76 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C52923"
+			(at 111.76 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c32c992e-cd51-4496-9d12-ad43c89f39ad")
 		)
@@ -9162,7 +9603,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 52.07 153.67 0)
+		(at 49.53 161.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9171,7 +9612,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b232711-6bd1-412e-a81b-59eebf9a28ff")
 		(property "Reference" "#PWR061"
-			(at 52.07 157.48 0)
+			(at 49.53 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9180,7 +9621,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 52.07 148.59 0)
+			(at 49.53 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9188,7 +9629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 153.67 0)
+			(at 49.53 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9197,7 +9638,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 153.67 0)
+			(at 49.53 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9206,7 +9647,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 52.07 153.67 0)
+			(at 49.53 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9413,6 +9854,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 38.1 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac41042b-aba3-48db-8513-830372560f53")
 		)
@@ -9478,6 +9927,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 91.44 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C17168"
+			(at 91.44 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -9685,6 +10150,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 228.6 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C20917"
+			(at 228.6 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3f2b5554-d3ca-4d80-a441-23a9a6f7ebb5")
 		)
@@ -9754,6 +10235,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 27.94 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C2988369"
+			(at 27.94 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "A7"
@@ -10135,6 +10632,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 121.92 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C15195"
+			(at 121.92 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c32c992e-cd51-4496-9d12-ad43c89f39ae")
 		)
@@ -10269,6 +10782,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 73.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C15525"
+			(at 73.66 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -10545,6 +11074,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 76.2 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "54dcd740-aafe-4f0f-8c4a-ed41f8d50a9b")
 		)
@@ -10619,6 +11156,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 95.25 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C18216"
+			(at 95.25 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bc096ab-c2ae-41e1-ad5e-d1e6308a076a")
 		)
@@ -10687,6 +11240,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 135.89 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C2913192"
+			(at 135.89 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "39"
@@ -10963,7 +11532,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 173.99 105.41 0)
 			(effects
 				(font
@@ -10988,6 +11557,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 173.99 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -11205,7 +11782,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 59.69 153.67 0)
+		(at 57.15 161.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11214,7 +11791,7 @@
 		(fields_autoplaced yes)
 		(uuid "bced29ad-8190-48ba-9aaa-0280c36453e4")
 		(property "Reference" "#PWR059"
-			(at 59.69 157.48 0)
+			(at 57.15 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11223,7 +11800,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 59.69 148.59 0)
+			(at 57.15 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11231,7 +11808,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 153.67 0)
+			(at 57.15 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11240,7 +11817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 153.67 0)
+			(at 57.15 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11249,7 +11826,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 59.69 153.67 0)
+			(at 57.15 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11322,6 +11899,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 139.7 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "8"
@@ -11497,7 +12082,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 77.47 153.67 0)
+		(at 78.74 170.18 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11506,7 +12091,7 @@
 		(fields_autoplaced yes)
 		(uuid "c709b2c9-615e-421a-98af-4fb7fe96d47a")
 		(property "Reference" "#PWR060"
-			(at 77.47 157.48 0)
+			(at 78.74 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11515,7 +12100,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 77.47 148.59 0)
+			(at 78.74 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11523,7 +12108,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 153.67 0)
+			(at 78.74 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11532,7 +12117,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 153.67 0)
+			(at 78.74 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11541,7 +12126,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 77.47 153.67 0)
+			(at 78.74 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11616,6 +12201,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 82.55 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1554"
+			(at 82.55 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28375771-334a-45e2-9f57-690ee609dbe1")
 		)
@@ -11686,6 +12287,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 113.03 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8328e3ed-eef1-455c-9f6b-db6b68ebdaae")
 		)
@@ -11753,6 +12362,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 46.99 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C25905"
+			(at 46.99 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9f780856-df14-4b92-bf4a-54e7b9784543")
 		)
@@ -11763,6 +12388,85 @@
 			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 49.53 166.37 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d64b4cd1-f443-4d7d-bd12-3023a0b4bb4f")
+		(property "Reference" "D3"
+			(at 52.07 165.4174 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 52.07 167.9574 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 49.53 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 49.53 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 49.53 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "lcsc" "C8598"
+			(at 49.53 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c66a4c1c-5099-4d68-b3da-d77d49e584a3")
+		)
+		(pin "1"
+			(uuid "ebf3c4cc-024d-4a36-9926-7e4b27731846")
+		)
+		(instances
+			(project ""
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -11887,6 +12591,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 158.75 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1525"
+			(at 158.75 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -12088,6 +12808,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 46.99 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C25905"
+			(at 46.99 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "09794790-21fb-4d26-89a7-1e038f4521f1")
 		)
@@ -12154,6 +12890,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 39.37 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C116501"
+			(at 39.37 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -12226,6 +12978,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 139.7 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1525"
+			(at 139.7 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e1640de4-7737-46af-8f9d-c42d69bfb495")
 		)
@@ -12294,6 +13062,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 64.77 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C1554"
+			(at 64.77 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -12496,6 +13280,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 39.37 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C116501"
+			(at 39.37 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7ad23402-916a-4844-9149-714d927c68f0")
 		)
@@ -12562,6 +13362,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 118.11 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C32346"
+			(at 118.11 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -12634,6 +13450,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "WM4893CT-ND"
+			(at 179.07 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C152351"
+			(at 179.07 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "705076f8-4f7d-4a69-b014-f2c73b52846e")
 		)
@@ -12697,6 +13529,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 88.9 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C74301"
+			(at 88.9 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -13019,7 +13867,7 @@
 		)
 	)
 	(sheet
-		(at 62.23 152.4)
+		(at 63.5 168.91)
 		(size 12.7 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13035,7 +13883,7 @@
 		)
 		(uuid "c5ba66a7-1bf4-4a9b-9189-a71a387639cc")
 		(property "Sheetname" "power"
-			(at 62.23 151.6884 0)
+			(at 63.5 168.1984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13044,7 +13892,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 62.23 164.4146 0)
+			(at 63.5 180.9246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13053,7 +13901,7 @@
 			)
 		)
 		(pin "VIN" input
-			(at 62.23 154.94 180)
+			(at 63.5 171.45 180)
 			(uuid "dd42226d-c4d6-4c53-81c6-bce9ee3ef05f")
 			(effects
 				(font
@@ -13063,7 +13911,7 @@
 			)
 		)
 		(pin "VOUT" output
-			(at 74.93 154.94 0)
+			(at 76.2 171.45 0)
 			(uuid "f474e016-6704-4ef6-987e-d3b596b55715")
 			(effects
 				(font

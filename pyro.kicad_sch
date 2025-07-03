@@ -2200,6 +2200,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 83.82 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C11702"
+			(at 83.82 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4a5d0126-0546-4335-9e75-515dc8cc8c19")
 		)
@@ -2270,6 +2286,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 129.54 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b076e6ef-01cc-4334-8959-f9857cef242d")
 		)
@@ -2338,6 +2362,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 99.06 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2475,6 +2507,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 81.28 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "0510c843-28b9-44bb-90f8-f5b241cc4aa5")
 		)
@@ -2566,6 +2606,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 90.17 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C20917"
+			(at 90.17 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8a4c61d3-90bc-48ee-bf41-f1ae27ce6ea1")
 		)
@@ -2639,6 +2695,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 87.63 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "09fcc1dd-d8dc-422c-a23c-8e87bb7ffd4d")
 		)
@@ -2709,6 +2773,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 114.3 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C11702"
+			(at 114.3 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16d9c673-b9c3-494d-8ffd-e8504a6462db")
 		)
@@ -2777,6 +2857,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 190.5 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2852,6 +2940,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 151.13 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C20917"
+			(at 151.13 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "11710668-df46-436d-a059-4c806568dbb4")
 		)
@@ -2923,6 +3027,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 175.26 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C11702"
+			(at 175.26 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -2998,6 +3118,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 120.65 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C20917"
+			(at 120.65 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "556fc8bb-5149-4bd0-8ea1-78b09b24da9b")
 		)
@@ -3071,6 +3207,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 99.06 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "edcfac20-0e56-4a9f-ae84-2d785b75d1f4")
 		)
@@ -3139,6 +3283,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 160.02 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3211,6 +3363,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 129.54 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1770e35-2c7a-4128-b86c-fb86846b5a23")
 		)
@@ -3279,6 +3439,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 144.78 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C11702"
+			(at 144.78 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3483,6 +3659,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 190.5 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "35da3644-462e-4c00-ada2-5f2b4897879d")
 		)
@@ -3619,6 +3803,14 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 160.02 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4fd84ffb-24a3-4d9c-abf1-27d0e08bfa09")
 		)
@@ -3690,6 +3882,22 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "digikey" ""
+			(at 181.61 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C20917"
+			(at 181.61 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"

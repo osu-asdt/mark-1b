@@ -4,7 +4,7 @@
 	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -0.5 0)
+		(at 0 4.95 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "1895417a-1079-48bf-be57-09120de45912")
@@ -215,7 +215,7 @@
 		(drill 3.88
 			(offset 0 -0.885)
 		)
-		(layers "*.Mask" "F.Cu")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(thermal_bridge_angle 45)
 		(uuid "7a7092c8-be62-4ef1-b785-691443629c63")
@@ -226,10 +226,21 @@
 		(drill
 			(offset -0.05 1.9)
 		)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(roundrect_rratio 0.15)
 		(thermal_bridge_angle 45)
 		(uuid "6c5f109f-b5f2-4590-bcb2-01e3df04b524")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/c-ant-916-pw-lp-a-3d.stp"
+		(offset
+			(xyz 0 -3.25 1.67)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -180 -0)
+		)
+	)
 )

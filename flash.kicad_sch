@@ -535,6 +535,22 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 120.65 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "C97521"
+			(at 120.65 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "927bd2d0-f021-4789-a9fb-bb78c1375bd1")
 		)
