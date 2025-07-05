@@ -99,4 +99,15 @@
 		(uuid "4e04ee45-b716-49db-b9e9-b1e86d78d51e")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/YG0043AA.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )
