@@ -5054,6 +5054,12 @@
 		(uuid "b46e87d6-d3cb-4e1b-8b27-b386bfe86077")
 	)
 	(junction
+		(at 33.02 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd1381e3-c356-4685-af7a-4fd1fe823b12")
+	)
+	(junction
 		(at 33.02 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5131,7 +5137,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 83.82) (xy 33.02 85.09)
+			(xy 33.02 83.82) (xy 33.02 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5148,16 +5154,6 @@
 			(type default)
 		)
 		(uuid "02bf1c23-cf40-4a25-bd2a-ec7937999bd9")
-	)
-	(wire
-		(pts
-			(xy 54.61 100.33) (xy 60.96 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "033dcd97-64e3-4b79-8494-9049f46d4b66")
 	)
 	(wire
 		(pts
@@ -5831,16 +5827,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 83.82) (xy 64.77 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ff06389-81a3-4ee2-bc48-d7215f6b8d92")
-	)
-	(wire
-		(pts
 			(xy 133.35 49.53) (xy 133.35 29.21)
 		)
 		(stroke
@@ -6351,7 +6337,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 83.82) (xy 46.99 83.82)
+			(xy 44.45 83.82) (xy 64.77 83.82)
 		)
 		(stroke
 			(width 0)
@@ -6781,7 +6767,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 100.33) (xy 46.99 100.33)
+			(xy 44.45 100.33) (xy 60.96 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7948,7 +7934,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C52923"
+		(property "LCSC" "C52923"
 			(at 60.96 104.14 0)
 			(effects
 				(font
@@ -8034,7 +8020,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 100.33 33.02 0)
 			(effects
 				(font
@@ -8120,7 +8106,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C25744"
+		(property "LCSC" "C25744"
 			(at 60.96 95.25 0)
 			(effects
 				(font
@@ -8206,7 +8192,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 185.42 44.45 0)
 			(effects
 				(font
@@ -8695,7 +8681,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C17168"
+		(property "LCSC" "C17168"
 			(at 91.44 102.87 0)
 			(effects
 				(font
@@ -8781,7 +8767,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C52923"
+		(property "LCSC" "C52923"
 			(at 168.91 46.99 0)
 			(effects
 				(font
@@ -8860,7 +8846,7 @@
 				(hide yes)
 			)
 		)
-		(property "lcsc" "C8598"
+		(property "LCSC" "C8598"
 			(at 57.15 166.37 0)
 			(effects
 				(font
@@ -8946,7 +8932,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 90.17 33.02 0)
 			(effects
 				(font
@@ -8987,7 +8973,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_Small"
+		(property "Value" "5.1k"
 			(at 196.088 113.03 0)
 			(effects
 				(font
@@ -9021,6 +9007,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 204.47 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9057,7 +9051,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R_Small"
+		(property "Value" "5.1k"
 			(at 209.55 113.0299 0)
 			(effects
 				(font
@@ -9091,6 +9085,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 207.01 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9271,7 +9273,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
+		(property "Value" "22p"
 			(at 125.73 147.3262 0)
 			(effects
 				(font
@@ -9308,6 +9310,14 @@
 			)
 		)
 		(property "digikey" ""
+			(at 123.19 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1555"
 			(at 123.19 146.05 0)
 			(effects
 				(font
@@ -9471,7 +9481,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C52923"
+		(property "LCSC" "C52923"
 			(at 82.55 33.02 0)
 			(effects
 				(font
@@ -9640,7 +9650,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C64898"
+		(property "LCSC" "C64898"
 			(at 231.14 50.8 0)
 			(effects
 				(font
@@ -9658,72 +9668,6 @@
 			(project ""
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 33.02 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4adb8c16-b148-4eca-9777-4eab4458a150")
-		(property "Reference" "#PWR067"
-			(at 33.02 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 33.02 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 33.02 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "36310533-0190-401c-8e98-92d9437589c5")
-		)
-		(instances
-			(project "practical-try2"
-				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
-					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -9990,7 +9934,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C52923"
+		(property "LCSC" "C52923"
 			(at 111.76 43.18 0)
 			(effects
 				(font
@@ -10349,7 +10293,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C17168"
+		(property "LCSC" "C17168"
 			(at 91.44 100.33 0)
 			(effects
 				(font
@@ -10570,7 +10514,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C20917"
+		(property "LCSC" "C20917"
 			(at 228.6 59.69 0)
 			(effects
 				(font
@@ -10657,7 +10601,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C2988369"
+		(property "LCSC" "C2988369"
 			(at 27.94 41.91 0)
 			(effects
 				(font
@@ -11052,7 +10996,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C15195"
+		(property "LCSC" "C15195"
 			(at 121.92 43.18 0)
 			(effects
 				(font
@@ -11204,7 +11148,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C15525"
+		(property "LCSC" "C15525"
 			(at 73.66 33.02 0)
 			(effects
 				(font
@@ -11435,7 +11379,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a72298b-d6c5-4aa7-b7b6-5c351ab05af4")
 		(property "Reference" "Y1"
-			(at 88.9 118.2368 90)
+			(at 88.9 115.6968 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11443,7 +11387,7 @@
 			)
 		)
 		(property "Value" "Crystal_GND24"
-			(at 88.9 120.7768 90)
+			(at 88.9 118.2368 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11477,17 +11421,16 @@
 				(hide yes)
 			)
 		)
-		(property "lcsc" "C331597"
+		(property "digikey" ""
 			(at 76.2 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "digikey" ""
-			(at 76.2 123.19 0)
+		(property "LCSC" "C501798"
+			(at 88.9 120.7768 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11510,74 +11453,6 @@
 			(project ""
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "Y1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 50.8 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "9cfc085c-b58c-4fdb-a0bb-316ae43c06a1")
-		(property "Reference" "JP2"
-			(at 50.8 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Bridged"
-			(at 50.8 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "801060d5-d057-44a3-8fe1-9369d86a3777")
-		)
-		(pin "1"
-			(uuid "a25f8c1b-7e77-44e0-936b-574a6778608f")
-		)
-		(instances
-			(project "practical-try2"
-				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
-					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -11644,7 +11519,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C18216"
+		(property "LCSC" "C18216"
 			(at 95.25 29.21 0)
 			(effects
 				(font
@@ -11730,13 +11605,12 @@
 				)
 			)
 		)
-		(property "lcsc" "C2913192"
+		(property "LCSC" "C2913192"
 			(at 135.89 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "39"
@@ -12560,7 +12434,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7d571cc-fbde-4a21-8027-4d99d3c054a8")
 		(property "Reference" "C1"
-			(at 85.09 125.7362 0)
+			(at 85.09 124.4662 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12568,8 +12442,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20p"
-			(at 85.09 128.2762 0)
+		(property "Value" "15p"
+			(at 85.09 127.0062 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12612,12 +12486,13 @@
 				)
 			)
 		)
-		(property "lcsc" "C1554"
-			(at 82.55 127 0)
+		(property "LCSC" "C1548"
+			(at 85.09 129.5462 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -12654,7 +12529,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
+		(property "Value" "22p"
 			(at 115.57 147.3262 0)
 			(effects
 				(font
@@ -12691,6 +12566,14 @@
 			)
 		)
 		(property "digikey" ""
+			(at 113.03 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1555"
 			(at 113.03 146.05 0)
 			(effects
 				(font
@@ -12773,7 +12656,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C25905"
+		(property "LCSC" "C25905"
 			(at 46.99 34.29 0)
 			(effects
 				(font
@@ -12918,7 +12801,7 @@
 				(hide yes)
 			)
 		)
-		(property "lcsc" "C8598"
+		(property "LCSC" "C8598"
 			(at 49.53 166.37 0)
 			(effects
 				(font
@@ -13070,7 +12953,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 158.75 46.99 0)
 			(effects
 				(font
@@ -13285,7 +13168,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C25905"
+		(property "LCSC" "C25905"
 			(at 46.99 31.75 0)
 			(effects
 				(font
@@ -13369,7 +13252,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C116501"
+		(property "LCSC" "C116501"
 			(at 39.37 100.33 0)
 			(effects
 				(font
@@ -13455,7 +13338,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 139.7 33.02 0)
 			(effects
 				(font
@@ -13489,7 +13372,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6a03c42-8d47-400a-a92d-c9996c37934f")
 		(property "Reference" "C2"
-			(at 67.31 118.1162 0)
+			(at 67.31 116.8462 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13497,8 +13380,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20p"
-			(at 67.31 120.6562 0)
+		(property "Value" "15p"
+			(at 67.31 119.3862 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13541,12 +13424,13 @@
 				)
 			)
 		)
-		(property "lcsc" "C1554"
-			(at 64.77 119.38 0)
+		(property "LCSC" "C1548"
+			(at 67.31 121.9262 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -13632,7 +13516,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 33.02 101.6 0)
+		(at 33.02 109.22 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13641,7 +13525,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1bfcc71-f81a-47b5-9039-21cfcb1ef026")
 		(property "Reference" "#PWR064"
-			(at 33.02 107.95 0)
+			(at 33.02 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13650,7 +13534,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 106.68 0)
+			(at 33.02 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13658,7 +13542,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 101.6 0)
+			(at 33.02 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13667,7 +13551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 101.6 0)
+			(at 33.02 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13676,7 +13560,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 33.02 101.6 0)
+			(at 33.02 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13688,7 +13572,7 @@
 			(uuid "c3574919-7127-44bf-9240-fdd2f13a6bd3")
 		)
 		(instances
-			(project ""
+			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "#PWR064")
 					(unit 1)
@@ -13757,7 +13641,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C116501"
+		(property "LCSC" "C116501"
 			(at 39.37 83.82 0)
 			(effects
 				(font
@@ -13782,7 +13666,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Bridged")
-		(at 50.8 83.82 0)
+		(at 33.02 105.41 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -13790,7 +13674,7 @@
 		(dnp no)
 		(uuid "f5eb7703-6171-435f-8287-8706cbd191b9")
 		(property "Reference" "JP1"
-			(at 50.8 81.534 0)
+			(at 30.734 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13798,7 +13682,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Bridged"
-			(at 50.8 80.01 0)
+			(at 29.21 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13807,7 +13691,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 50.8 83.82 0)
+			(at 33.02 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13816,7 +13700,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 83.82 0)
+			(at 33.02 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13825,7 +13709,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 50.8 83.82 0)
+			(at 33.02 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13840,7 +13724,7 @@
 			(uuid "67cd662a-c4b8-4bc0-96b2-8862914d53a4")
 		)
 		(instances
-			(project ""
+			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "JP1")
 					(unit 1)
@@ -13909,7 +13793,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C32346"
+		(property "LCSC" "C32346"
 			(at 118.11 142.24 0)
 			(effects
 				(font
@@ -13995,7 +13879,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C152351"
+		(property "LCSC" "C152351"
 			(at 179.07 111.76 0)
 			(effects
 				(font
@@ -14076,7 +13960,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C74301"
+		(property "LCSC" "C74301"
 			(at 88.9 115.57 0)
 			(effects
 				(font

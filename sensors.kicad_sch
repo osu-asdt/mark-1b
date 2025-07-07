@@ -3774,7 +3774,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C919695"
+		(property "LCSC" "C919695"
 			(at 251.46 132.08 0)
 			(effects
 				(font
@@ -3890,7 +3890,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C11702"
+		(property "LCSC" "C11702"
 			(at 120.65 160.02 0)
 			(effects
 				(font
@@ -3976,7 +3976,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 184.15 114.3 0)
 			(effects
 				(font
@@ -4128,7 +4128,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 125.73 55.88 0)
 			(effects
 				(font
@@ -4214,7 +4214,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C52923"
+		(property "LCSC" "C52923"
 			(at 234.95 111.76 0)
 			(effects
 				(font
@@ -4432,7 +4432,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C97627"
+		(property "LCSC" "C97627"
 			(at 179.07 130.81 0)
 			(effects
 				(font
@@ -4866,7 +4866,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 101.6 109.22 0)
 			(effects
 				(font
@@ -5018,7 +5018,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 243.84 111.76 0)
 			(effects
 				(font
@@ -5230,7 +5230,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C16772"
+		(property "LCSC" "C16772"
 			(at 265.43 138.43 0)
 			(effects
 				(font
@@ -5382,7 +5382,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C1525"
+		(property "LCSC" "C1525"
 			(at 191.77 58.42 0)
 			(effects
 				(font
@@ -5666,7 +5666,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C52923"
+		(property "LCSC" "C52923"
 			(at 203.2 58.42 0)
 			(effects
 				(font
@@ -5883,7 +5883,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C481898"
+		(property "LCSC" "C481898"
 			(at 185.42 80.01 0)
 			(effects
 				(font
@@ -6566,7 +6566,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C194919"
+		(property "LCSC" "C194919"
 			(at 100.33 74.93 0)
 			(effects
 				(font

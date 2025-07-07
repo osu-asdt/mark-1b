@@ -1268,7 +1268,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C96446"
+		(property "LCSC" "C96446"
 			(at 123.19 73.66 0)
 			(effects
 				(font
@@ -1419,7 +1419,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C40256"
+		(property "LCSC" "C40256"
 			(at 142.24 77.47 0)
 			(effects
 				(font
@@ -1592,7 +1592,7 @@
 				)
 			)
 		)
-		(property "lcsc" "C59461"
+		(property "LCSC" "C59461"
 			(at 165.1 73.66 0)
 			(effects
 				(font
