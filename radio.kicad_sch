@@ -5682,7 +5682,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 144.78 78.74 0)
 			(effects
 				(font
@@ -5709,7 +5709,16 @@
 				(hide yes)
 			)
 		)
-		(property "digikey" "490-3254-1-ND"
+		(property "digikey" ""
+			(at 144.78 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1622"
 			(at 144.78 78.74 0)
 			(effects
 				(font

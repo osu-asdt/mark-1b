@@ -1033,6 +1033,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "2007-BB-2020BGR-TRBCT-ND"
+			(at 156.21 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "fb44840c-a75f-4c8e-bb6b-49e52330d55c")
 		)
@@ -1107,6 +1116,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 95.25 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "2007-BB-2020BGR-TRBCT-ND"
 			(at 95.25 59.69 0)
 			(effects
 				(font
@@ -1197,6 +1215,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "2007-BB-2020BGR-TRBCT-ND"
+			(at 135.89 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "fb44840c-a75f-4c8e-bb6b-49e52330d55e")
 		)
@@ -1271,6 +1298,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 115.57 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "2007-BB-2020BGR-TRBCT-ND"
 			(at 115.57 59.69 0)
 			(effects
 				(font
@@ -1485,6 +1521,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 176.53 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "2007-BB-2020BGR-TRBCT-ND"
 			(at 176.53 59.69 0)
 			(effects
 				(font

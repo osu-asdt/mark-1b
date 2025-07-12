@@ -701,16 +701,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 80.01) (xy 130.81 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "100443c0-6a85-4361-9b6e-c37d968c8153")
-	)
-	(wire
-		(pts
 			(xy 130.81 69.85) (xy 132.08 69.85)
 		)
 		(stroke
@@ -748,6 +738,16 @@
 			(type default)
 		)
 		(uuid "2af86d59-e252-4317-b0e2-cd4664f56dde")
+	)
+	(wire
+		(pts
+			(xy 130.81 80.01) (xy 132.08 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "498a0130-b20b-42b3-b1f7-2b93111509fe")
 	)
 	(wire
 		(pts
@@ -818,16 +818,6 @@
 			(type default)
 		)
 		(uuid "a0dfe7a9-5af7-44e1-8646-83fc2ef12276")
-	)
-	(wire
-		(pts
-			(xy 132.08 80.01) (xy 130.81 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a72e18dd-cabc-4d39-9246-8a48122590c0")
 	)
 	(wire
 		(pts
@@ -919,6 +909,17 @@
 			(justify right)
 		)
 		(uuid "43ea6898-c691-419d-a5e8-2592b589eb65")
+	)
+	(hierarchical_label "PG"
+		(shape output)
+		(at 130.81 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78d83cb1-ac23-460b-929c-71c9ece6314b")
 	)
 	(hierarchical_label "VOUT"
 		(shape output)
@@ -1015,7 +1016,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "NR3015T-2R2M"
 			(at 156.21 67.31 90)
 			(effects
 				(font
@@ -1023,7 +1024,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
+		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-30xx"
 			(at 156.21 69.85 0)
 			(effects
 				(font
@@ -1056,6 +1057,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C86423"
+			(at 156.21 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1140,72 +1150,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 130.81 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "87a5584e-da5e-4a0c-8f69-7a4721b75713")
-		(property "Reference" "#PWR068"
-			(at 130.81 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 130.81 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 130.81 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d716b18a-e21a-4081-b847-8e0b9d35de0b")
-		)
-		(instances
-			(project "practical-try2"
-				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/c5ba66a7-1bf4-4a9b-9189-a71a387639cc"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 123.19 73.66 0)
 		(unit 1)
@@ -1274,6 +1218,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -1425,6 +1370,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "5"
@@ -1598,6 +1544,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(pin "2"

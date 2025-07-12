@@ -5632,6 +5632,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 91.44) (xy 60.96 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04848149-96ac-481d-a9de-a0c3d67bf17e")
+	)
+	(wire
+		(pts
 			(xy 231.14 48.26) (xy 231.14 46.99)
 		)
 		(stroke
@@ -6099,6 +6109,16 @@
 			(type default)
 		)
 		(uuid "30289383-0e43-446d-9318-de8434326355")
+	)
+	(wire
+		(pts
+			(xy 96.52 173.99) (xy 99.06 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3085f2ec-c8b0-4461-89af-a1f6c786d847")
 	)
 	(wire
 		(pts
@@ -7572,16 +7592,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 91.44) (xy 60.96 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe612d06-7c12-425b-b309-c1e7794cc59a")
-	)
-	(wire
-		(pts
 			(xy 152.4 170.18) (xy 156.21 170.18)
 		)
 		(stroke
@@ -7979,6 +7989,16 @@
 			(justify left bottom)
 		)
 		(uuid "a2bbc363-c062-4c21-bdef-0c79faf313b5")
+	)
+	(label "~{RESET}"
+		(at 99.06 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3b8907c-57e9-43cb-b701-1775913f2f3e")
 	)
 	(label "LED_D"
 		(at 238.76 104.14 180)
@@ -11777,7 +11797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 73.66 33.02 0)
 			(effects
 				(font
@@ -11812,7 +11832,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C96446"
 			(at 73.66 33.02 0)
 			(effects
 				(font
@@ -12041,10 +12061,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9a72298b-d6c5-4aa7-b7b6-5c351ab05af4")
 		(property "Reference" "Y1"
-			(at 88.9 115.6968 90)
+			(at 87.122 118.364 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12052,7 +12071,7 @@
 			)
 		)
 		(property "Value" "Crystal_GND24"
-			(at 88.9 118.2368 90)
+			(at 87.122 120.142 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12901,7 +12920,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c22f7367-572b-49a4-8581-664ed944b971")
 		(property "Reference" "#PWR066"
 			(at 60.96 95.25 0)
@@ -12913,7 +12931,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 60.96 86.36 0)
+			(at 60.96 86.614 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12951,7 +12969,7 @@
 			(uuid "217ed8bb-6c4a-49c9-89c1-1ac9ae4603f3")
 		)
 		(instances
-			(project ""
+			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc"
 					(reference "#PWR066")
 					(unit 1)
@@ -15215,6 +15233,16 @@
 		(pin "VOUT" output
 			(at 96.52 171.45 0)
 			(uuid "f474e016-6704-4ef6-987e-d3b596b55715")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PG" output
+			(at 96.52 173.99 0)
+			(uuid "c70ac73d-b202-4753-bce6-5e335e09b8f5")
 			(effects
 				(font
 					(size 1.27 1.27)
