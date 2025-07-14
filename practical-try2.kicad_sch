@@ -5622,7 +5622,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 142.24) (xy 40.64 142.24)
+			(xy 38.1 142.24) (xy 45.72 142.24)
 		)
 		(stroke
 			(width 0)
@@ -7941,7 +7941,7 @@
 		(uuid "8661719c-9338-40be-9ebe-40cc0de9c73a")
 	)
 	(label "BATTERY_SENSE"
-		(at 40.64 142.24 0)
+		(at 45.72 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
