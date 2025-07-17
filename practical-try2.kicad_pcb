@@ -6345,18 +6345,7 @@
 			(uuid "30756ab9-2de5-4e3d-81d6-02ced5286692")
 		)
 		(fp_text user "*"
-			(at -2.5648 -2.4 0)
-			(layer "F.SilkS")
-			(uuid "6205d977-b908-40fb-a43d-31d0623fb0b1")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.15)
-				)
-			)
-		)
-		(fp_text user "*"
-			(at -2.5648 -2.4 180)
+			(at -2.225 -2.775 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d1452906-e59e-41c3-a456-bd026803ba3d")
@@ -7496,7 +7485,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at -0.0675 0.9875 90)
+			(at -0.6675 0.9375 90)
 			(layer "F.SilkS")
 			(uuid "b729cbd0-af72-43ec-8e49-70907ac6905f")
 			(effects
@@ -10017,7 +10006,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at -0.45 -1.25 180)
+			(at -1.2 1.3 180)
 			(layer "F.SilkS")
 			(uuid "fa0f433b-93dd-4a54-a3cf-acddef12eae4")
 			(effects
@@ -10242,7 +10231,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C25"
-			(at 1.615804 0.509128 180)
+			(at 1.4 0.85 180)
 			(layer "F.SilkS")
 			(uuid "6063dda1-8000-49a0-8e21-a54709f70d5c")
 			(effects
@@ -12661,7 +12650,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 1.633417 0.629325 135)
+			(at 1.414214 0 225)
 			(layer "F.SilkS")
 			(uuid "5414dc86-cacd-4efb-bb87-2e34796b7f5e")
 			(effects
@@ -13239,7 +13228,7 @@
 		(descr "8-Lead Plastic WSON, 2x2mm Body, 0.5mm Pitch, WSON-8, http://www.ti.com/lit/ds/symlink/lm27761.pdf")
 		(tags "WSON 8 1EP ThermalVias")
 		(property "Reference" "U9"
-			(at 0.5 1.88 0)
+			(at 0.1 -1.95 0)
 			(layer "F.SilkS")
 			(uuid "418bb755-5ba1-4ea7-9ada-fe91b2d05282")
 			(effects
@@ -16644,6 +16633,7 @@
 				(layer "B.Cu"
 					(shape rect)
 					(size 1 1)
+					(thermal_bridge_angle 45)
 					(zone_connect 2)
 				)
 			)
@@ -17397,7 +17387,7 @@
 			(net 1 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "6a2040c7-a4c9-4566-a325-d87036ba4e0b")
+			(uuid "d524f7ca-7d8b-496d-beec-7226f9893d4f")
 		)
 		(pad "S1" thru_hole oval
 			(at 4.32 -3.125 90)
@@ -17409,7 +17399,7 @@
 			(net 1 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "6a2040c7-a4c9-4566-a325-d87036ba4e0b")
+			(uuid "4231e891-12aa-45a0-9e5e-2b36b2a52feb")
 		)
 		(pad "S1" thru_hole oval
 			(at 4.32 1.075 90)
@@ -17421,7 +17411,7 @@
 			(net 1 "GND")
 			(pinfunction "SHIELD")
 			(pintype "passive")
-			(uuid "6a2040c7-a4c9-4566-a325-d87036ba4e0b")
+			(uuid "ab35d0ae-b8ed-4bbb-ba36-92c7c93badf1")
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
@@ -18085,7 +18075,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C34"
-			(at 0 -1.16 0)
+			(at 0.05 1.05 0)
 			(layer "F.SilkS")
 			(uuid "cc60838c-c167-4fe1-b787-629ff97d9dfe")
 			(effects
@@ -18536,7 +18526,7 @@
 		(descr "SMD Crystal SERIES SMD2016/4 http://www.q-crystal.com/upload/5/2015552223166229.pdf, 2.0x1.6mm^2 package")
 		(tags "SMD SMT crystal")
 		(property "Reference" "Y1"
-			(at -0.007107 1.995585 225)
+			(at -0.608148 1.889519 225)
 			(layer "F.SilkS")
 			(uuid "d2ff2895-f431-45e7-bdb3-432671487042")
 			(effects
@@ -19625,8 +19615,8 @@
 			(uuid "c1c24a76-ee13-43e4-8dcf-258ec6e41cef")
 		)
 		(fp_circle
-			(center -1.629 -2.1)
-			(end -1.529 -2.1)
+			(center -2.45 -1.7)
+			(end -2.35 -1.7)
 			(stroke
 				(width 0.2)
 				(type solid)
@@ -20435,7 +20425,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R24"
-			(at 0.5 -1.540946 180)
+			(at -0.65 -1.640946 180)
 			(layer "F.SilkS")
 			(uuid "6f1e0e88-a16b-4c4a-a886-452530e58625")
 			(effects
@@ -23897,8 +23887,9 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 0 -1.43 90)
+			(at 1.4 -0.51 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9aecea63-4b69-4176-9f82-746448797c5b")
 			(effects
 				(font
@@ -32519,7 +32510,25 @@
 				"jijXpFUAAFIEAAD8fgAAiIwo16RVAABqdwAA/H4AALCOKNekVQAAGQAAAP1+AACIjCjXpFUAAACV"
 				"E6j8fgAAMK0SqPx+AABgjxOo/H4AAGCPE6j8fgAAUJATqPx+AABQkBOo/H4AAH0XAAAIAAAAfRcA"
 				"AD4AAADwAwAA/H4AAPCOKNekVQAAancAAPx+AADQjijXpFUAAAEAAAAAAAAAcI8o16RVAADwjijX"
-				"pFUAAKIEAAD8fgAAAAAAAAAAAABrdwAA/H4AAA=="
+				"pFUAAKIEAAD8fgAAAAAAAAAAAABrdwAA/H4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+				"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
 			)
 			(uuid "4ff42543-87b0-4e98-a2fa-98ae395c4cc1")
 		)
