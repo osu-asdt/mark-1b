@@ -59,3 +59,6 @@ All of the RF lines are carefully kept as short and straight as possible, with s
 ### Pyro
 Each of the four pyro channels includes a wire tied high (through a current-limiting resistor), and wire connected to a low-side switch.  The low-side switch is an N channel MOSFET, which connects the charge to ground, firing it.  Each low-side switch also includes a voltage divider, for measuring continuity (when a charge is connected, the other end will pull it high, allowing the computer to see that a charge is there).  Each MOSFET has a pulldown on its gate for safety.
 
+## Acknowledgements
+The Mark 1B is closely based off of the design of the [Mark 1](https://github.com/osu-asdt/mark-1), which is itself a re-layout of Anthony Rubio's, Alaxander Nutt's, Abdulrahman Almutairi, and Devasis Aryal's [senior capstone project](https://github.com/rubioanthony/SeniorDesignProject).  Many of the broad design decisions were based on Project Icarus's LDRC, and much of the software is reused verbatim (though that is not included in this repository).
+

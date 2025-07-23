@@ -13041,7 +13041,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f8cd8b0-d63e-4a1c-86e4-9336e7bb2111")
+			(uuid "0f8cd8b0-d63e-4a1c-86e4-9336e7bb2112")
 		)
 		(instances
 			(project ""
@@ -13320,7 +13320,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "839d6f4f-9e10-47bf-96c0-d4c9e0bc54a4")
+			(uuid "839d6f4f-9e10-47bf-96c0-d4c9e0bc54a5")
 		)
 		(instances
 			(project "practical-try2"
