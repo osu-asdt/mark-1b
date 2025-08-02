@@ -2703,6 +2703,12 @@
 		(color 0 0 0 0)
 		(uuid "e417c0d1-07b2-486a-937d-bcbf97b44089")
 	)
+	(junction
+		(at 119.38 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa02ed26-26a0-45b5-9b5f-80534d09a37b")
+	)
 	(no_connect
 		(at 118.11 80.01)
 		(uuid "00a8a689-e0a6-4cef-8f31-2b41596597ea")
@@ -3113,6 +3119,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 148.59) (xy 63.5 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6792bbdd-d3e4-4340-b0ca-c9e4f0447f05")
+	)
+	(wire
+		(pts
 			(xy 168.91 125.73) (xy 167.64 125.73)
 		)
 		(stroke
@@ -3220,6 +3236,16 @@
 			(type default)
 		)
 		(uuid "9816ab66-e35d-4a0b-8774-c06ec5572cd5")
+	)
+	(wire
+		(pts
+			(xy 63.5 148.59) (xy 63.5 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf21fa1-76de-48b2-bdbd-37f090260e3a")
 	)
 	(wire
 		(pts
@@ -3353,6 +3379,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 146.05) (xy 121.92 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c526ff8e-e7c3-4760-b9b1-f4c3b611bf41")
+	)
+	(wire
+		(pts
 			(xy 203.2 53.34) (xy 203.2 54.61)
 		)
 		(stroke
@@ -3433,7 +3469,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 146.05) (xy 121.92 146.05)
+			(xy 116.84 146.05) (xy 119.38 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3540,6 +3576,16 @@
 			(type default)
 		)
 		(uuid "ff14c390-e6b5-4875-a3ad-0ed242a48ae4")
+	)
+	(wire
+		(pts
+			(xy 119.38 146.05) (xy 119.38 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff7473d7-adbe-439b-ba92-1707644aefa9")
 	)
 	(wire
 		(pts
@@ -3715,6 +3761,17 @@
 			(justify left)
 		)
 		(uuid "ac7cd82c-ffd2-4161-8173-a992e452fe0c")
+	)
+	(hierarchical_label "TIMEPULSE"
+		(shape output)
+		(at 119.38 148.59 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf7bff5f-0d7d-488d-a29b-2ee35911a6ce")
 	)
 	(hierarchical_label "SCL"
 		(shape input)
@@ -6642,6 +6699,72 @@
 			(project ""
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4c9c3e1c-e881-443f-87c9-ef407201feab"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 63.5 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef36aa41-ceef-469e-a977-c49eaee86c21")
+		(property "Reference" "#PWR096"
+			(at 63.5 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 63.5 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 63.5 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "23e349ae-8157-4838-92d8-ec3d9d0aa392")
+		)
+		(instances
+			(project ""
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4c9c3e1c-e881-443f-87c9-ef407201feab"
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)

@@ -7130,6 +7130,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 77.47) (xy 166.37 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0f6d2b0-9a19-4ba8-ba47-2ba414452743")
+	)
+	(wire
+		(pts
 			(xy 130.81 49.53) (xy 130.81 39.37)
 		)
 		(stroke
@@ -8118,6 +8128,16 @@
 		)
 		(uuid "63497a23-eaca-4627-bee7-ae45f2786ad3")
 	)
+	(label "TIMEPULSE"
+		(at 166.37 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63536ec4-c906-4a63-9e4d-cd32ec722d63")
+	)
 	(label "~{RESET}"
 		(at 156.21 162.56 0)
 		(effects
@@ -8537,6 +8557,37 @@
 			(justify left bottom)
 		)
 		(uuid "feed4449-5f1d-48ed-a8cf-af913f6793c5")
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 176.53 118.11 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "681fb256-e25b-4e1c-bb6b-00d0e66ac08e")
+		(property "Netclass" "50"
+			(at 177.2285 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -3.81 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9935,7 +9986,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 196.088 113.03 0)
+			(at 198.882 112.522 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10002,10 +10053,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "292405c8-094a-4fca-8fd7-8d5a28653c0d")
 		(property "Reference" "R26"
-			(at 209.55 110.4899 0)
+			(at 208.534 110.49 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -10014,7 +10064,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 209.55 113.0299 0)
+			(at 208.534 112.522 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14458,7 +14508,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3401A"
+		(property "Value" "AOSS21311C"
 			(at 57.15 165.0999 0)
 			(effects
 				(font
@@ -14478,7 +14528,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+		(property "Datasheet" "https://www.aosmd.com/sites/default/files/res/datasheets/AOSS21311C.pdf"
 			(at 55.88 167.64 0)
 			(effects
 				(font
@@ -14488,7 +14538,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+		(property "Description" "-4.3A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 			(at 50.8 163.83 0)
 			(effects
 				(font
@@ -14497,7 +14547,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C15127"
+		(property "LCSC" "C3280149"
 			(at 50.8 163.83 0)
 			(effects
 				(font
@@ -14634,7 +14684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
+		(property "Footprint" "custom:TS-1088-AR02016"
 			(at 39.37 95.25 0)
 			(effects
 				(font
@@ -14669,7 +14719,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C116501"
+		(property "LCSC" "C720477"
 			(at 39.37 100.33 0)
 			(effects
 				(font
@@ -15026,7 +15076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
+		(property "Footprint" "custom:TS-1088-AR02016"
 			(at 39.37 78.74 0)
 			(effects
 				(font
@@ -15061,7 +15111,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C116501"
+		(property "LCSC" "C720477"
 			(at 39.37 83.82 0)
 			(effects
 				(font
