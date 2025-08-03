@@ -8238,6 +8238,16 @@
 		)
 		(uuid "9e1d6faf-0ef1-402b-81a0-7c1485024a9d")
 	)
+	(label "SCK"
+		(at 107.95 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a1c87349-e465-4ec5-9f78-ebd3f9b41acf")
+	)
 	(label "USB_D+"
 		(at 55.88 44.45 0)
 		(effects
@@ -8267,16 +8277,6 @@
 			(justify right bottom)
 		)
 		(uuid "a4fee2c2-c4a9-410c-a4ae-81bbb8abcddc")
-	)
-	(label "SCK"
-		(at 166.37 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ac3f7396-72d6-4ba0-a77a-3e8d68b47bde")
 	)
 	(label "~{HIGHG_CS}"
 		(at 200.66 130.81 180)
@@ -8347,16 +8347,6 @@
 			(justify left bottom)
 		)
 		(uuid "bd732c8a-82be-45ab-bb04-fbbcedd07aa2")
-	)
-	(label "GPS_EXTINT"
-		(at 107.95 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "be44c3f5-45af-4df9-9cea-d71a35c8cd1d")
 	)
 	(label "LED_CLK"
 		(at 101.6 57.15 180)
@@ -8487,6 +8477,16 @@
 			(justify right bottom)
 		)
 		(uuid "ebdb2bd8-79db-4a66-9877-9e81d8e43f9e")
+	)
+	(label "GPS_EXTINT"
+		(at 166.37 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec14915b-5f9e-43c4-8df9-a2224897ec7e")
 	)
 	(label "BATTERY_SENSE"
 		(at 107.95 80.01 180)
