@@ -2404,7 +2404,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 49.53) (xy 74.93 49.53)
+			(xy 106.68 46.99) (xy 74.93 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2794,7 +2794,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 55.88) (xy 106.68 57.15)
+			(xy 106.68 54.61) (xy 106.68 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2874,7 +2874,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 49.53) (xy 74.93 57.15)
+			(xy 74.93 46.99) (xy 74.93 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2934,7 +2934,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 50.8) (xy 106.68 49.53)
+			(xy 106.68 49.53) (xy 106.68 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4000,15 +4000,15 @@
 		(dnp no)
 		(uuid "31535613-a76d-4dec-8af1-e04a594c9974")
 		(property "Reference" "U11"
-			(at 90.17 51.816 0)
+			(at 90.424 50.038 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "~"
-			(at 90.17 50.8 0)
+		(property "Value" "TPS259470ARPW"
+			(at 90.17 52.324 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4236,7 +4236,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 106.68 53.34 0)
+		(at 106.68 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4245,7 +4245,7 @@
 		(fields_autoplaced yes)
 		(uuid "44f09e5a-3ca4-4136-85f3-768902e4f69a")
 		(property "Reference" "R22"
-			(at 109.22 52.0699 0)
+			(at 109.22 50.7999 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -4254,7 +4254,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 109.22 54.6099 0)
+			(at 109.22 53.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4263,7 +4263,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 106.68 53.34 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4272,7 +4272,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 106.68 53.34 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4281,7 +4281,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 106.68 53.34 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4290,7 +4290,7 @@
 			)
 		)
 		(property "digikey" ""
-			(at 106.68 53.34 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4298,7 +4298,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 106.68 53.34 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
