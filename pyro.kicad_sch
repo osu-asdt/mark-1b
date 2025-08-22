@@ -1133,8 +1133,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:AO3400A"
+		(symbol "Transistor_FET:Q_NMOS_GSD"
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1149,7 +1150,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "AO3400A"
+			(property "Value" "Q_NMOS_GSD"
 				(at 5.08 0 0)
 				(effects
 					(font
@@ -1158,28 +1159,16 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-				(at 5.08 -3.81 0)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 					(hide yes)
 				)
 			)
-			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1188,7 +1177,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "N-Channel MOSFET"
+			(property "Description" "N-MOSFET transistor, gate/source/drain"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1197,7 +1186,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1206,7 +1195,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "AO3400A_0_1"
+			(symbol "Q_NMOS_GSD_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -1350,7 +1339,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+						(xy 2.921 0.381) (xy 3.683 0.381)
 					)
 					(stroke
 						(width 0)
@@ -1373,7 +1362,7 @@
 					)
 				)
 			)
-			(symbol "AO3400A_1_1"
+			(symbol "Q_NMOS_GSD_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -1991,6 +1980,12 @@
 		(uuid "42454a65-d27c-467e-bfc4-53a00dc94be0")
 	)
 	(junction
+		(at 129.54 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46ca1021-27a2-4e21-a3a4-33a13afaf144")
+	)
+	(junction
 		(at 120.65 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2027,6 +2022,12 @@
 		(uuid "5b44f0a5-d66e-49c1-b2a9-0ba47983cb28")
 	)
 	(junction
+		(at 190.5 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e30e902-93d8-4252-af94-88fae5fb2cea")
+	)
+	(junction
 		(at 129.54 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2045,6 +2046,18 @@
 		(uuid "81f7cc6a-c932-4ec2-aa4e-b1b73092b420")
 	)
 	(junction
+		(at 160.02 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91f7f9d9-aa04-48ef-8f48-04418cd1f859")
+	)
+	(junction
+		(at 124.46 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5cef77c-c27c-4abb-a163-37b51b11390e")
+	)
+	(junction
 		(at 74.93 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2055,6 +2068,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aaa8dbeb-8d16-40ac-be14-c0220475371e")
+	)
+	(junction
+		(at 90.17 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3d125f5-236e-49b4-9a68-94569d7f738d")
 	)
 	(junction
 		(at 59.69 57.15)
@@ -2119,6 +2138,10 @@
 		(uuid "a15ca2e2-9ad6-412f-afd9-4d2fefed51bd")
 	)
 	(no_connect
+		(at 102.87 71.12)
+		(uuid "bd91ab97-c97e-4f55-bbc0-9c4b0a972698")
+	)
+	(no_connect
 		(at 102.87 63.5)
 		(uuid "f5c60c19-b00e-4582-b0c6-249770cc44be")
 	)
@@ -2151,16 +2174,6 @@
 			(type default)
 		)
 		(uuid "03ac7709-4ef7-4bb4-a414-83868462d611")
-	)
-	(wire
-		(pts
-			(xy 135.89 130.81) (xy 129.54 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0456a886-59aa-4a22-a9c8-b0418813894e")
 	)
 	(wire
 		(pts
@@ -2224,7 +2237,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 130.81) (xy 220.98 132.08)
+			(xy 220.98 130.81) (xy 220.98 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2254,13 +2267,23 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 130.81) (xy 160.02 130.81)
+			(xy 129.54 137.16) (xy 114.3 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "11e3b77d-19df-494f-a2e3-3612d5691e49")
+		(uuid "12672321-bee1-4d31-8311-ff7a97596947")
+	)
+	(wire
+		(pts
+			(xy 109.22 137.16) (xy 107.95 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "139930ef-d1e8-4036-821a-dd30fcce157b")
 	)
 	(wire
 		(pts
@@ -2304,6 +2327,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 77.47) (xy 109.22 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b67335f-6742-4a1e-adc3-2bb2ae714fa9")
+	)
+	(wire
+		(pts
 			(xy 220.98 128.27) (xy 220.98 130.81)
 		)
 		(stroke
@@ -2311,6 +2344,16 @@
 			(type default)
 		)
 		(uuid "2050b6fb-656d-41f2-8ebd-3639f5b495af")
+	)
+	(wire
+		(pts
+			(xy 109.22 68.58) (xy 102.87 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20f42567-613c-4aef-b485-ecfaeb806fa5")
 	)
 	(wire
 		(pts
@@ -2374,6 +2417,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 137.16) (xy 190.5 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ab98c20-f933-4a74-9e07-a47e6e184772")
+	)
+	(wire
+		(pts
 			(xy 123.19 96.52) (xy 142.24 96.52)
 		)
 		(stroke
@@ -2434,16 +2487,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 130.81) (xy 160.02 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "446eb29d-ffde-41d5-9505-359d2bd0c660")
-	)
-	(wire
-		(pts
 			(xy 151.13 129.54) (xy 151.13 130.81)
 		)
 		(stroke
@@ -2461,16 +2504,6 @@
 			(type default)
 		)
 		(uuid "4cec0332-a572-4e45-8f89-389bdf2dc2ae")
-	)
-	(wire
-		(pts
-			(xy 227.33 129.54) (xy 227.33 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4da2335f-1a7e-4ad1-8412-402793783d9e")
 	)
 	(wire
 		(pts
@@ -2524,7 +2557,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 130.81) (xy 129.54 132.08)
+			(xy 129.54 130.81) (xy 129.54 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2604,17 +2637,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 130.81) (xy 220.98 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "650fcd73-a578-425a-b36d-114ca4e9ac6a")
-	)
-	(wire
-		(pts
-			(xy 190.5 130.81) (xy 190.5 132.08)
+			(xy 190.5 130.81) (xy 190.5 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2634,7 +2657,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 57.15) (xy 124.46 83.82)
+			(xy 124.46 57.15) (xy 124.46 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2654,7 +2677,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 77.47) (xy 153.67 77.47)
+			(xy 124.46 77.47) (xy 153.67 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2674,16 +2697,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 130.81) (xy 190.5 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73710991-765d-491c-a9f8-3e68624672dd")
-	)
-	(wire
-		(pts
 			(xy 124.46 99.06) (xy 124.46 93.98)
 		)
 		(stroke
@@ -2691,16 +2704,6 @@
 			(type default)
 		)
 		(uuid "77c51d00-ffa0-4401-94cc-96c20700edb9")
-	)
-	(wire
-		(pts
-			(xy 124.46 83.82) (xy 130.81 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a20260b-7b54-4548-90f0-474cf001da74")
 	)
 	(wire
 		(pts
@@ -2754,13 +2757,13 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 83.82) (xy 130.81 77.47)
+			(xy 109.22 74.93) (xy 109.22 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8b543857-9ea9-4ca4-b78c-5b75f338f43d")
+		(uuid "880e95d5-0632-45bd-a716-10edeb1ba376")
 	)
 	(wire
 		(pts
@@ -2821,6 +2824,16 @@
 			(type default)
 		)
 		(uuid "9d822471-fa46-428c-88cf-6d865bc3e8f3")
+	)
+	(wire
+		(pts
+			(xy 160.02 137.16) (xy 129.54 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a07b7440-a5b9-4389-b077-67501558fbdd")
 	)
 	(wire
 		(pts
@@ -2964,6 +2977,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 137.16) (xy 107.95 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfb1cea7-92f6-4b5e-99a5-199cd20e2c37")
+	)
+	(wire
+		(pts
 			(xy 227.33 115.57) (xy 227.33 116.84)
 		)
 		(stroke
@@ -3104,6 +3127,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 77.47) (xy 124.46 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f96429-ac2d-4391-a169-b7b1e4970924")
+	)
+	(wire
+		(pts
 			(xy 120.65 123.19) (xy 121.92 123.19)
 		)
 		(stroke
@@ -3114,13 +3147,13 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 129.54) (xy 196.85 130.81)
+			(xy 160.02 130.81) (xy 160.02 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd68ff86-43d3-4598-a4c9-58da8caad48b")
+		(uuid "dcce93b7-75ec-498d-adaf-d8ce925f811d")
 	)
 	(wire
 		(pts
@@ -3131,6 +3164,26 @@
 			(type default)
 		)
 		(uuid "de7007fb-688c-4785-950a-4eab132bc394")
+	)
+	(wire
+		(pts
+			(xy 109.22 69.85) (xy 109.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1258030-9c6b-49aa-bc78-0a30d37dddef")
+	)
+	(wire
+		(pts
+			(xy 190.5 137.16) (xy 160.02 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e39c5a0e-21a6-4e00-932e-32a19e224ade")
 	)
 	(wire
 		(pts
@@ -3164,6 +3217,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 77.47) (xy 90.17 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb58c5da-de7f-41a0-bdd6-33019b6635b2")
+	)
+	(wire
+		(pts
 			(xy 153.67 74.93) (xy 144.78 74.93)
 		)
 		(stroke
@@ -3184,33 +3247,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 129.54) (xy 135.89 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbc6b43c-8965-4bfe-88ed-15e1ca854096")
-	)
-	(wire
-		(pts
-			(xy 166.37 129.54) (xy 166.37 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdc29475-b257-4239-930c-1a7a29b4165c")
-	)
-	(wire
-		(pts
-			(xy 90.17 80.01) (xy 90.17 76.2)
+			(xy 90.17 80.01) (xy 90.17 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fe84fffe-c79c-459d-8b31-652ff6847999")
+	)
+	(label "PYRO_RETURN"
+		(at 115.57 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9dc90f8-5238-4c6c-b9e5-534c9dde8263")
 	)
 	(hierarchical_label "P2G"
 		(shape input)
@@ -3738,16 +3791,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 220.98 132.08 0)
+		(at 107.95 138.43 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1e3e4db9-8937-46a4-81f2-25e9dbbde7c3")
-		(property "Reference" "#PWR023"
-			(at 220.98 138.43 0)
+		(uuid "210fbb78-0b8b-436c-86ca-cc2e3d848747")
+		(property "Reference" "#PWR0103"
+			(at 107.95 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3756,7 +3810,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.98 137.16 0)
+			(at 107.95 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3764,7 +3818,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 132.08 0)
+			(at 107.95 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3773,7 +3827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 132.08 0)
+			(at 107.95 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3782,7 +3836,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 132.08 0)
+			(at 107.95 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3791,12 +3845,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "306d18cd-1075-472c-8ceb-fe938f0e71dc")
+			(uuid "a7cbd7c2-3687-451e-96fd-568ec2105fdb")
 		)
 		(instances
 			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
-					(reference "#PWR023")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -3898,7 +3952,77 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:AO3400A")
+		(lib_id "Device:R_Small")
+		(at 109.22 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b99d02a-a1a0-459a-b4a3-cfb91d368c11")
+		(property "Reference" "R29"
+			(at 111.76 71.1199 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "510"
+			(at 111.76 73.6599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 109.22 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 109.22 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 109.22 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d732d29c-db6d-474c-9d1a-a6efc9eab1ca")
+		)
+		(pin "2"
+			(uuid "eadb032a-2cb5-41e5-94b7-76c460e4d6af")
+		)
+		(instances
+			(project ""
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 127 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3915,7 +4039,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
+		(property "Value" "HL3416"
 			(at 133.35 124.4599 0)
 			(effects
 				(font
@@ -3926,27 +4050,24 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 132.08 125.095 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 132.08 127 0)
+			(at 132.08 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 				(hide yes)
 			)
 		)
-		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+		(property "Datasheet" "~"
+			(at 127 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
 			(at 127 123.19 0)
 			(effects
 				(font
@@ -3963,7 +4084,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20917"
+		(property "LCSC" "C28646273"
 			(at 127 123.19 0)
 			(effects
 				(font
@@ -4488,7 +4609,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:AO3400A")
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 187.96 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4505,7 +4626,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
+		(property "Value" "HL3416"
 			(at 194.31 124.4599 0)
 			(effects
 				(font
@@ -4516,27 +4637,24 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 193.04 125.095 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 193.04 127 0)
+			(at 193.04 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 				(hide yes)
 			)
 		)
-		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+		(property "Datasheet" "~"
+			(at 187.96 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
 			(at 187.96 123.19 0)
 			(effects
 				(font
@@ -4553,7 +4671,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20917"
+		(property "LCSC" "C28646273"
 			(at 187.96 123.19 0)
 			(effects
 				(font
@@ -4734,7 +4852,139 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:AO3400A")
+		(lib_id "power:GND")
+		(at 227.33 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "615a9eda-cc65-4a00-9846-88ec678e5b2b")
+		(property "Reference" "#PWR023"
+			(at 227.33 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 227.33 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 227.33 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
+		)
+		(instances
+			(project ""
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7bd10192-c966-4507-b37d-ea2350fd52e6")
+		(property "Reference" "#PWR022"
+			(at 196.85 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
+		)
+		(instances
+			(project ""
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 157.48 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4751,7 +5001,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
+		(property "Value" "HL3416"
 			(at 163.83 124.4599 0)
 			(effects
 				(font
@@ -4762,27 +5012,24 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 162.56 125.095 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 162.56 127 0)
+			(at 162.56 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 				(hide yes)
 			)
 		)
-		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+		(property "Datasheet" "~"
+			(at 157.48 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
 			(at 157.48 123.19 0)
 			(effects
 				(font
@@ -4799,7 +5046,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20917"
+		(property "LCSC" "C28646273"
 			(at 157.48 123.19 0)
 			(effects
 				(font
@@ -4908,6 +5155,72 @@
 			(project ""
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 135.89 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87050928-24ce-401b-9dbd-76515630f63b")
+		(property "Reference" "#PWR020"
+			(at 135.89 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.89 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.89 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
+		)
+		(instances
+			(project ""
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -5103,6 +5416,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Value" "NetTie_2"
@@ -5111,6 +5425,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
@@ -5243,17 +5558,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 111.76 137.16 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d551b7d9-eb64-40c3-abaf-c184fe67a9ce")
+		(property "Reference" "NT2"
+			(at 111.76 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 111.76 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad2.0mm"
+			(at 111.76 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 111.76 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 111.76 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "16d74425-47d9-43bc-b229-b9361557ef45")
+		)
+		(pin "1"
+			(uuid "8ba720fa-09b3-4854-a92f-e641dd21a464")
+		)
+		(instances
+			(project "practical-try2"
+				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
+					(reference "NT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 160.02 132.08 0)
+		(at 166.37 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c753ea4c-4a3e-453d-bba1-ab613058b96a")
+		(uuid "d55dfc29-273c-41f3-8bf2-f0e7d3383186")
 		(property "Reference" "#PWR021"
-			(at 160.02 138.43 0)
+			(at 166.37 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5262,7 +5648,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 137.16 0)
+			(at 166.37 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5270,7 +5656,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 132.08 0)
+			(at 166.37 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5279,7 +5665,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 132.08 0)
+			(at 166.37 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5288,7 +5674,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 132.08 0)
+			(at 166.37 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5297,10 +5683,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6c7d310b-37f4-4c81-a103-08e4db3eb954")
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
 		)
 		(instances
-			(project "practical-try2"
+			(project ""
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
 					(reference "#PWR021")
 					(unit 1)
@@ -5369,72 +5755,6 @@
 			(project "practical-try2"
 				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
 					(reference "#PWR0101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 190.5 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e31c0758-7404-46cf-9e19-bd58ca4a02d9")
-		(property "Reference" "#PWR022"
-			(at 190.5 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 190.5 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "61268a57-3ffc-4bbc-85f0-020567431422")
-		)
-		(instances
-			(project "practical-try2"
-				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -5528,72 +5848,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 129.54 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f1f3482c-9057-4164-b2ba-1d021b3de763")
-		(property "Reference" "#PWR020"
-			(at 129.54 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "581d4fa6-dcf8-4064-8fec-3666c54ca9af")
-		)
-		(instances
-			(project ""
-				(path "/d55f8c11-a4c4-4495-a151-d8c08ef39cbc/4d145c6b-0823-4832-b4e0-a4286da849fc"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 196.85 119.38 0)
 		(unit 1)
@@ -5681,7 +5935,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:AO3400A")
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 218.44 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5698,7 +5952,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AO3400A"
+		(property "Value" "HL3416"
 			(at 224.79 124.4599 0)
 			(effects
 				(font
@@ -5709,27 +5963,24 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 223.52 125.095 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 223.52 127 0)
+			(at 223.52 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 				(hide yes)
 			)
 		)
-		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+		(property "Datasheet" "~"
+			(at 218.44 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
 			(at 218.44 123.19 0)
 			(effects
 				(font
@@ -5746,7 +5997,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C20917"
+		(property "LCSC" "C28646273"
 			(at 218.44 123.19 0)
 			(effects
 				(font
