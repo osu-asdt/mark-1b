@@ -5778,7 +5778,7 @@
 		(uuid "e079b299-a0be-4253-bd7e-e4d3f5588fc6")
 	)
 	(junction
-		(at 60.96 100.33)
+		(at 53.34 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e16e89ed-28e0-4c3e-bf15-8359e3512ad8")
@@ -5879,7 +5879,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 91.44) (xy 60.96 92.71)
+			(xy 53.34 91.44) (xy 53.34 92.71)
 		)
 		(stroke
 			(width 0)
@@ -6079,7 +6079,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 100.33) (xy 64.77 100.33)
+			(xy 53.34 100.33) (xy 57.15 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7009,7 +7009,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 97.79) (xy 60.96 100.33)
+			(xy 53.34 97.79) (xy 53.34 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7159,7 +7159,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 83.82) (xy 64.77 83.82)
+			(xy 44.45 83.82) (xy 53.34 83.82)
 		)
 		(stroke
 			(width 0)
@@ -7659,7 +7659,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 100.33) (xy 60.96 100.33)
+			(xy 44.45 100.33) (xy 53.34 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7959,7 +7959,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 100.33) (xy 60.96 101.6)
+			(xy 53.34 100.33) (xy 53.34 101.6)
 		)
 		(stroke
 			(width 0)
@@ -8238,7 +8238,7 @@
 		(uuid "488fcd57-2351-477d-9fea-a8c60b2386d1")
 	)
 	(label "~{RESET}"
-		(at 64.77 100.33 0)
+		(at 57.15 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8618,7 +8618,7 @@
 		(uuid "dcff860e-d94b-4533-82c1-6a0092fa1dbf")
 	)
 	(label "BOOT"
-		(at 64.77 83.82 0)
+		(at 53.34 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8836,7 +8836,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 60.96 104.14 0)
+		(at 53.34 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8845,7 +8845,7 @@
 		(fields_autoplaced yes)
 		(uuid "02be294f-6521-452f-b4d0-19dc30552934")
 		(property "Reference" "C26"
-			(at 63.5 102.8762 0)
+			(at 55.88 102.8762 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8854,7 +8854,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 63.5 105.4162 0)
+			(at 55.88 105.4162 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8863,7 +8863,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 60.96 104.14 0)
+			(at 53.34 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8872,7 +8872,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 60.96 104.14 0)
+			(at 53.34 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8881,7 +8881,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 60.96 104.14 0)
+			(at 53.34 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8890,7 +8890,7 @@
 			)
 		)
 		(property "digikey" ""
-			(at 60.96 104.14 0)
+			(at 53.34 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8898,7 +8898,7 @@
 			)
 		)
 		(property "LCSC" "C52923"
-			(at 60.96 104.14 0)
+			(at 53.34 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9010,7 +9010,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 60.96 95.25 0)
+		(at 53.34 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9019,7 +9019,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a147769-2570-45a3-903c-d2f8e2cb4498")
 		(property "Reference" "R21"
-			(at 63.5 93.9799 0)
+			(at 55.88 93.9799 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -9028,7 +9028,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 63.5 96.5199 0)
+			(at 55.88 96.5199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9037,7 +9037,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 60.96 95.25 0)
+			(at 53.34 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9046,7 +9046,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 60.96 95.25 0)
+			(at 53.34 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9055,7 +9055,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 60.96 95.25 0)
+			(at 53.34 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9064,7 +9064,7 @@
 			)
 		)
 		(property "digikey" ""
-			(at 60.96 95.25 0)
+			(at 53.34 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9072,7 +9072,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 60.96 95.25 0)
+			(at 53.34 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9338,7 +9338,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 60.96 106.68 0)
+		(at 53.34 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9347,7 +9347,7 @@
 		(fields_autoplaced yes)
 		(uuid "115c3263-997c-4c9f-a737-06640ea64229")
 		(property "Reference" "#PWR065"
-			(at 60.96 113.03 0)
+			(at 53.34 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9356,7 +9356,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 60.96 111.76 0)
+			(at 53.34 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9364,7 +9364,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 106.68 0)
+			(at 53.34 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9373,7 +9373,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 106.68 0)
+			(at 53.34 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9382,7 +9382,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 106.68 0)
+			(at 53.34 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13794,7 +13794,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 60.96 91.44 0)
+		(at 53.34 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13802,7 +13802,7 @@
 		(dnp no)
 		(uuid "c22f7367-572b-49a4-8581-664ed944b971")
 		(property "Reference" "#PWR066"
-			(at 60.96 95.25 0)
+			(at 53.34 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13811,7 +13811,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 60.96 86.614 0)
+			(at 53.34 86.614 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13819,7 +13819,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 91.44 0)
+			(at 53.34 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13828,7 +13828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 91.44 0)
+			(at 53.34 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13837,7 +13837,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 60.96 91.44 0)
+			(at 53.34 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14794,7 +14794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:TS-1088-AR02016"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
 			(at 39.37 95.25 0)
 			(effects
 				(font
@@ -14829,7 +14829,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C720477"
+		(property "LCSC" ""
 			(at 39.37 100.33 0)
 			(effects
 				(font
@@ -15252,7 +15252,7 @@
 				)
 			)
 		)
-		(property "Footprint" "custom:TS-1088-AR02016"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS810"
 			(at 39.37 78.74 0)
 			(effects
 				(font
@@ -15287,7 +15287,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C720477"
+		(property "LCSC" ""
 			(at 39.37 83.82 0)
 			(effects
 				(font

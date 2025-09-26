@@ -4972,7 +4972,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad2798350")
 		)
 		(instances
 			(project ""
@@ -5215,7 +5215,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad2798351")
 		)
 		(instances
 			(project ""
@@ -5683,7 +5683,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2c1a66e-665e-43b5-94e1-d8bad279834f")
+			(uuid "d2c1a66e-665e-43b5-94e1-d8bad2798352")
 		)
 		(instances
 			(project ""
